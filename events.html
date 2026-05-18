@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events & Networking | CodeQueen Connect</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="index.css">
+
+  <style>
+
+    body{
+      background: #f8f9fa;
+    }
+
+    .hero{
+      background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1511578314322-379afb476865');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 100px 0;
+    }
+
+    .card-box{
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      height: 100%;
+    }
+
+    .card-box:hover{
+      transform: translateY(-5px);
+    }
+
+    .event-img{
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .category-box{
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    }
+
+    .section-title{
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .announcement{
+      background: #fff3cd;
+      padding: 15px;
+      border-left: 5px solid orange;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="index.html">
+      CodeQueen Connect
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="opportunities.html">Opportunities</a></li>
+        <li class="nav-item"><a class="nav-link" href="mentorship.html">Mentorship</a></li>
+        <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero text-center">
+
+  <div class="container">
+
+    <h1 class="display-4 fw-bold">
+      Events & Networking
+    </h1>
+
+    <p class="lead mt-3">
+      Stay updated with workshops, mentorship sessions,
+      alumni meetups, and career development events.
+    </p>
+
+    <a href="#register" class="btn btn-light btn-lg mt-3">
+      Register for Events
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FEATURED EVENT -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Featured Event
+  </h2>
+
+  <div class="card-box">
+
+    <div class="row align-items-center">
+
+      <div class="col-md-6">
+        <img
+        src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a"
+        class="event-img">
+      </div>
+
+      <div class="col-md-6">
+
+        <h2 class="fw-bold">
+          Annual Alumni Meetup 2026
+        </h2>
+
+        <p class="mt-3">
+          Join students and alumni for networking,
+          mentorship discussions, career opportunities,
+          and professional collaboration.
+        </p>
+
+        <p><strong>Date:</strong> 20 June 2026</p>
+        <p><strong>Location:</strong> Kampala Serena Hotel</p>
+
+        <button class="btn btn-dark btn-lg">
+          Register Now
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- UPCOMING EVENTS -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Upcoming Events
+  </h2>
+
+  <div class="row g-4">
+
+    <!-- EVENT 1 -->
+    <div class="col-md-4">
+
+      <div class="card-box">
+
+        <img
+        src="https://images.unsplash.com/photo-1511578314322-379afb476865"
+        class="event-img">
+
+        <h4 class="mt-3">
+          Career Guidance Workshop
+        </h4>
+
+        <p><strong>Date:</strong> 25 May 2026</p>
+        <p><strong>Location:</strong> Online</p>
+
+        <p>
+          Learn career planning and professional development
+          from experienced alumni.
+        </p>
+
+        <button class="btn btn-dark w-100">
+          Register
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- EVENT 2 -->
+    <div class="col-md-4">
+
+      <div class="card-box">
+
+        <img
+        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+        class="event-img">
+
+        <h4 class="mt-3">
+          Tech Talk Webinar
+        </h4>
+
+        <p><strong>Date:</strong> 30 May 2026</p>
+        <p><strong>Location:</strong> Zoom Meeting</p>
+
+        <p>
+          Alumni in technology share industry trends
+          and software engineering skills.
+        </p>
+
+        <button class="btn btn-dark w-100">
+          Join Event
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- EVENT 3 -->
+    <div class="col-md-4">
+
+      <div class="card-box">
+
+        <img
+        src="https://images.unsplash.com/photo-1515169067868-5387ec356754"
+        class="event-img">
+
+        <h4 class="mt-3">
+          Internship Preparation Seminar
+        </h4>
+
+        <p><strong>Date:</strong> 5 June 2026</p>
+        <p><strong>Location:</strong> CodeQueen Hall</p>
+
+        <p>
+          Prepare for internships through CV writing,
+          interview coaching, and networking.
+        </p>
+
+        <button class="btn btn-dark w-100">
+          Register
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EVENT CATEGORIES -->
+<section class="bg-light py-5">
+
+  <div class="container">
+
+    <h2 class="text-center section-title">
+      Event Categories
+    </h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="category-box">
+          🎓 Academic Events
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="category-box">
+          💼 Career Development
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="category-box">
+          🤝 Networking Events
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="category-box">
+          🌐 Online Webinars
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REGISTRATION FORM -->
+<section class="container py-5" id="register">
+
+  <h2 class="text-center section-title">
+    Event Registration
+  </h2>
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-8">
+
+      <form class="card-box">
+
+        <input
+        type="text"
+        class="form-control mb-3"
+        placeholder="Full Name">
+
+        <input
+        type="email"
+        class="form-control mb-3"
+        placeholder="Email Address">
+
+        <select class="form-select mb-3">
+          <option>Select Event</option>
+          <option>Career Guidance Workshop</option>
+          <option>Tech Talk Webinar</option>
+          <option>Internship Preparation Seminar</option>
+        </select>
+
+        <select class="form-select mb-3">
+          <option>Select Role</option>
+          <option>Student</option>
+          <option>Alumni</option>
+        </select>
+
+        <button class="btn btn-dark w-100">
+          Submit Registration
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PAST EVENTS -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Past Events
+  </h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-6">
+
+      <div class="card-box">
+
+        <h4>2025 Alumni Networking Dinner</h4>
+
+        <p>
+          Students connected with alumni professionals
+          from different industries and gained career advice.
+        </p>
+
+        <button class="btn btn-outline-dark">
+          View Highlights
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <div class="card-box">
+
+        <h4>Women in Technology Summit</h4>
+
+        <p>
+          Female alumni shared experiences in software engineering,
+          leadership, and entrepreneurship.
+        </p>
+
+        <button class="btn btn-outline-dark">
+          View Highlights
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-light py-5 text-center">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Testimonials
+    </h2>
+
+    <p class="fst-italic">
+      “The networking event helped me meet my mentor and gain internship opportunities.”
+    </p>
+
+    <p class="fst-italic">
+      “I learned valuable career skills through alumni workshops.”
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Announcements
+  </h2>
+
+  <div class="announcement">
+    📢 Registration for the Tech Talk Webinar closes on 28 May 2026.
+  </div>
+
+  <div class="announcement">
+    📢 New mentorship webinar added for software engineering students.
+  </div>
+
+  <div class="announcement">
+    📢 Venue for the Alumni Meetup changed to Serena Hotel Conference Hall.
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="bg-dark text-white text-center py-5">
+
+  <div class="container">
+
+    <h2 class="fw-bold">
+      Be Part of the Community
+    </h2>
+
+    <p>
+      Join networking events and connect with students and alumni.
+    </p>
+
+    <div class="mt-4">
+
+      <button class="btn btn-light btn-lg me-2">
+        View All Events
+      </button>
+
+      <button class="btn btn-primary btn-lg me-2">
+        Register Now
+      </button>
+
+      <button class="btn btn-outline-light btn-lg">
+        Host an Event
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white text-center py-3">
+
+  <p class="mb-0">
+    © 2026 CodeQueen Connect | Events & Networking
+  </p>
+
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

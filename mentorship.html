@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mentorship Program</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+
+  <style>
+    .mentor-img{
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .card-box{
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+      background: #fff;
+    }
+
+    .card-box:hover{
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .section-title{
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .step-box{
+      padding: 20px;
+      border-radius: 10px;
+      background: #f8f9fa;
+      height: 100%;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="index.html">
+      CodeQueen Connect
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="opportunities.html">Opportunities</a></li>
+        <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+
+  </div>
+</nav>
+
+<!-- TITLE + INTRO -->
+<section class="container py-5 text-center">
+
+  <h1 class="fw-bold">Mentorship Program</h1>
+
+  <p class="text-muted fs-5 mt-3">
+    Connect students with experienced alumni for guidance, career support, and professional growth.
+  </p>
+
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="container py-4">
+
+  <h2 class="text-center section-title">How Mentorship Works</h2>
+
+  <div class="row g-4 text-center">
+
+    <div class="col-md-3">
+      <div class="step-box">
+        <i class="fas fa-user-plus fa-2x mb-2"></i>
+        <h6>1. Request</h6>
+        <p>Student requests mentorship</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="step-box">
+        <i class="fas fa-check-circle fa-2x mb-2"></i>
+        <h6>2. Acceptance</h6>
+        <p>Alumni accepts request</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="step-box">
+        <i class="fas fa-comments fa-2x mb-2"></i>
+        <h6>3. Connect</h6>
+        <p>They communicate & plan sessions</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="step-box">
+        <i class="fas fa-graduation-cap fa-2x mb-2"></i>
+        <h6>4. Growth</h6>
+        <p>Guidance sessions happen</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MENTORS SECTION -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">Available Mentors</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card-box text-center">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="mentor-img">
+
+        <h5>Sarah N.</h5>
+        <p>Software Engineer - Google</p>
+        <p><strong>Expertise:</strong> Web Development</p>
+
+        <button class="btn btn-dark w-100">Request Mentorship</button>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card-box text-center">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="mentor-img">
+
+        <h5>Michael K.</h5>
+        <p>HR Manager - Tech Corp</p>
+        <p><strong>Expertise:</strong> Leadership & Career Growth</p>
+
+        <button class="btn btn-dark w-100">Request Mentorship</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MENTEE SECTION -->
+<section class="bg-light py-5">
+
+  <div class="container text-center">
+
+    <h2 class="section-title">Students Looking for Mentors</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="p-3 border rounded">
+          <h5>Jane A.</h5>
+          <p>Interest: Web Development</p>
+          <button class="btn btn-outline-dark">Offer Mentorship</button>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 border rounded">
+          <h5>David M.</h5>
+          <p>Interest: Business & Entrepreneurship</p>
+          <button class="btn btn-outline-dark">Offer Mentorship</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REQUEST FORM -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">Request Mentorship</h2>
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-8">
+
+      <form class="p-4 border rounded">
+
+        <input type="text" class="form-control mb-3" placeholder="Your Name">
+
+        <input type="email" class="form-control mb-3" placeholder="Email">
+
+        <input type="text" class="form-control mb-3" placeholder="Area of Interest">
+
+        <input type="text" class="form-control mb-3" placeholder="Preferred Mentor Field">
+
+        <textarea class="form-control mb-3" rows="4" placeholder="Message"></textarea>
+
+        <button class="btn btn-dark w-100">Submit Request</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SESSIONS -->
+<section class="container py-5 text-center">
+
+  <h2 class="section-title">Mentorship Sessions</h2>
+
+  <p class="text-muted">Upcoming webinars, guidance talks, and online sessions</p>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="p-3 border rounded">
+        <h5>Career Guidance Talk</h5>
+        <p>25 May 2026</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-3 border rounded">
+        <h5>Tech Mentorship Webinar</h5>
+        <p>30 May 2026</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-light py-5 text-center">
+
+  <div class="container">
+
+    <h2 class="section-title">Success Stories</h2>
+
+    <p class="fst-italic">“My mentor helped me secure my internship in software development.”</p>
+    <p class="fst-italic">“I improved my leadership skills through regular mentorship sessions.”</p>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="text-white text-center py-5" style="background:#111;">
+
+  <div class="container">
+
+    <h2 class="fw-bold">Become Part of the Mentorship Network</h2>
+
+    <div class="mt-3">
+      <button class="btn btn-primary me-2">Become a Mentor</button>
+      <button class="btn btn-light me-2">Find a Mentor</button>
+      <button class="btn btn-outline-light">Join Program</button>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

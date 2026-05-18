@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Opportunities | CodeQueen Connect</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+
+    body{
+      background:#f8f9fa;
+    }
+
+    .hero{
+      background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+      background-size:cover;
+      background-position:center;
+      color:white;
+      padding:100px 0;
+    }
+
+    .card-box{
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+      height:100%;
+    }
+
+    .card-box:hover{
+      transform:translateY(-5px);
+    }
+
+    .section-title{
+      font-weight:bold;
+      margin-bottom:20px;
+    }
+
+    .featured-img{
+      width:100%;
+      border-radius:12px;
+      height:350px;
+      object-fit:cover;
+    }
+
+    .announcement{
+      background:#fff3cd;
+      border-left:5px solid orange;
+      padding:15px;
+      border-radius:5px;
+      margin-bottom:10px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="index.html">
+      CodeQueen Connect
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+        <li class="nav-item"><a class="nav-link" href="mentorship.html">Mentorship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+
+  <div class="container">
+
+    <h1 class="display-4 fw-bold">
+      Career Opportunities
+    </h1>
+
+    <p class="lead mt-3">
+      Explore internships, jobs, scholarships, training programs,
+      and career opportunities shared by alumni and partner organizations.
+    </p>
+
+    <a href="#opportunities" class="btn btn-light btn-lg mt-3">
+      Explore Opportunities
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FEATURED OPPORTUNITY -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Featured Opportunity
+  </h2>
+
+  <div class="card-box">
+
+    <div class="row align-items-center">
+
+      <div class="col-md-6">
+
+        <img
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+        class="featured-img">
+
+      </div>
+
+      <div class="col-md-6">
+
+        <h2 class="fw-bold">
+          Google Africa Developer Scholarship 2026
+        </h2>
+
+        <p class="mt-3">
+          Gain access to advanced software engineering training,
+          mentorship, certifications, and global networking opportunities.
+        </p>
+
+        <p><strong>Deadline:</strong> 30 June 2026</p>
+        <p><strong>Type:</strong> Scholarship Program</p>
+
+        <button class="btn btn-dark btn-lg">
+          Apply Now
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SEARCH & FILTER -->
+<section class="container py-4">
+
+  <h2 class="text-center section-title">
+    Search Opportunities
+  </h2>
+
+  <div class="row g-3">
+
+    <div class="col-md-4">
+      <input
+      type="text"
+      class="form-control"
+      placeholder="Search internships...">
+    </div>
+
+    <div class="col-md-3">
+      <select class="form-select">
+        <option>Category</option>
+        <option>Technology</option>
+        <option>Business</option>
+        <option>Sports</option>
+      </select>
+    </div>
+
+    <div class="col-md-3">
+      <select class="form-select">
+        <option>Type</option>
+        <option>Internship</option>
+        <option>Full-Time</option>
+        <option>Remote</option>
+      </select>
+    </div>
+
+    <div class="col-md-2">
+      <button class="btn btn-dark w-100">
+        Search
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- OPPORTUNITY LISTINGS -->
+<section class="container py-5" id="opportunities">
+
+  <h2 class="text-center section-title">
+    Job & Internship Listings
+  </h2>
+
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-md-4">
+
+      <div class="card-box">
+
+        <h4>Software Engineering Internship</h4>
+
+        <p><strong>Company:</strong> MTN Uganda</p>
+        <p><strong>Location:</strong> Kampala</p>
+        <p><strong>Type:</strong> Internship</p>
+
+        <p>
+          Gain hands-on experience in web development,
+          databases, and software engineering.
+        </p>
+
+        <p><strong>Deadline:</strong> 25 June 2026</p>
+
+        <button class="btn btn-dark w-100">
+          Apply
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-4">
+
+      <div class="card-box">
+
+        <h4>Marketing Assistant</h4>
+
+        <p><strong>Company:</strong> Airtel Uganda</p>
+        <p><strong>Location:</strong> Kampala</p>
+        <p><strong>Type:</strong> Full-Time</p>
+
+        <p>
+          Support marketing campaigns and communication activities.
+        </p>
+
+        <p><strong>Deadline:</strong> 28 June 2026</p>
+
+        <button class="btn btn-dark w-100">
+          Apply
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-4">
+
+      <div class="card-box">
+
+        <h4>Sports Management Internship</h4>
+
+        <p><strong>Organization:</strong> Uganda Sports Federation</p>
+        <p><strong>Location:</strong> Kampala</p>
+        <p><strong>Type:</strong> Part-Time</p>
+
+        <p>
+          Assist in event management and athlete coordination.
+        </p>
+
+        <p><strong>Deadline:</strong> 2 July 2026</p>
+
+        <button class="btn btn-dark w-100">
+          Apply
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SCHOLARSHIPS -->
+<section class="bg-light py-5">
+
+  <div class="container">
+
+    <h2 class="text-center section-title">
+      Scholarships & Training Programs
+    </h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+
+        <div class="card-box">
+
+          <h5>Leadership Scholarship</h5>
+
+          <p><strong>Provider:</strong> Mastercard Foundation</p>
+
+          <p><strong>Duration:</strong> 1 Year</p>
+
+          <button class="btn btn-outline-dark w-100">
+            Apply
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card-box">
+
+          <h5>UI/UX Design Bootcamp</h5>
+
+          <p><strong>Provider:</strong> CodeQueen</p>
+
+          <p><strong>Duration:</strong> 3 Months</p>
+
+          <button class="btn btn-outline-dark w-100">
+            Apply
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card-box">
+
+          <h5>Digital Marketing Certification</h5>
+
+          <p><strong>Provider:</strong> Google</p>
+
+          <p><strong>Duration:</strong> 6 Weeks</p>
+
+          <button class="btn btn-outline-dark w-100">
+            Apply
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ALUMNI SHARED -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Alumni Shared Opportunities
+  </h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-6">
+
+      <div class="card-box">
+
+        <h5>Sarah N.</h5>
+
+        <p><strong>Company:</strong> Google</p>
+
+        <p>
+          Shared a software engineering internship opportunity
+          for final year students.
+        </p>
+
+        <button class="btn btn-dark">
+          Connect
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-6">
+
+      <div class="card-box">
+
+        <h5>Michael K.</h5>
+
+        <p><strong>Company:</strong> Deloitte</p>
+
+        <p>
+          Shared graduate trainee opportunities for business students.
+        </p>
+
+        <button class="btn btn-dark">
+          Connect
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CAREER EVENTS -->
+<section class="bg-light py-5">
+
+  <div class="container">
+
+    <h2 class="text-center section-title">
+      Career Events & Recruitment Drives
+    </h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+
+        <div class="card-box text-center">
+
+          <h5>Career Fair 2026</h5>
+
+          <p>Meet employers and recruiters.</p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card-box text-center">
+
+          <h5>CV Writing Clinic</h5>
+
+          <p>Improve your CV and portfolio.</p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card-box text-center">
+
+          <h5>Interview Preparation</h5>
+
+          <p>Prepare for professional interviews.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- APPLICATION FORM -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Apply for Opportunities
+  </h2>
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-8">
+
+      <form class="card-box">
+
+        <input
+        type="text"
+        class="form-control mb-3"
+        placeholder="Full Name">
+
+        <input
+        type="email"
+        class="form-control mb-3"
+        placeholder="Email Address">
+
+        <select class="form-select mb-3">
+          <option>Select Opportunity</option>
+          <option>Software Internship</option>
+          <option>Leadership Scholarship</option>
+          <option>Marketing Assistant</option>
+        </select>
+
+        <input
+        type="file"
+        class="form-control mb-3">
+
+        <textarea
+        class="form-control mb-3"
+        rows="4"
+        placeholder="Message"></textarea>
+
+        <button class="btn btn-dark w-100">
+          Submit Application
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-light py-5 text-center">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Success Stories
+    </h2>
+
+    <p class="fst-italic">
+      “I got my internship through CodeQueen Connect.”
+    </p>
+
+    <p class="fst-italic">
+      “An alumni mentor referred me for a job opportunity.”
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section class="container py-5">
+
+  <h2 class="text-center section-title">
+    Announcements
+  </h2>
+
+  <div class="announcement">
+    📢 Applications closing soon for the MTN Internship Program.
+  </div>
+
+  <div class="announcement">
+    📢 New remote software jobs now available.
+  </div>
+
+  <div class="announcement">
+    📢 Scholarships updated for 2026 intake.
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="bg-dark text-white text-center py-5">
+
+  <div class="container">
+
+    <h2 class="fw-bold">
+      Build Your Career Today
+    </h2>
+
+    <p>
+      Explore opportunities, connect with alumni,
+      and grow professionally.
+    </p>
+
+    <div class="mt-4">
+
+      <button class="btn btn-light btn-lg me-2">
+        Apply Now
+      </button>
+
+      <button class="btn btn-primary btn-lg me-2">
+        Share Opportunity
+      </button>
+
+      <button class="btn btn-outline-light btn-lg">
+        Explore Careers
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white text-center py-3">
+
+  <p class="mb-0">
+    © 2026 CodeQueen Connect | Career Opportunities
+  </p>
+
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
