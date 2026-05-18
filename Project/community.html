@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Hub | CodeQueen Connect</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+    body{
+      background:#f8f9fa;
+    }
+
+    .card-box{
+      background:#fff;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      height:100%;
+    }
+
+    .post-box{
+      background:#fff;
+      padding:15px;
+      border-radius:10px;
+      border-left:5px solid #0d6efd;
+      margin-bottom:15px;
+    }
+
+    .section-title{
+      font-weight:bold;
+      margin-bottom:20px;
+    }
+
+    .badge-role{
+      font-size:12px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="index.html">
+      CodeQueen Connect
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="opportunities.html">Opportunities</a></li>
+        <li class="nav-item"><a class="nav-link" href="mentorship.html">Mentorship</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+
+  </div>
+</nav>
+
+<!-- TITLE + INTRO -->
+<section class="container py-5 text-center">
+
+  <h1 class="fw-bold">Community Hub</h1>
+
+  <p class="text-muted fs-5 mt-3">
+    “A space where students and alumni connect, share ideas, ask questions, and grow together.”
+  </p>
+
+</section>
+
+<!-- DISCUSSION SECTION -->
+<section class="container py-4">
+
+  <h2 class="section-title text-center">Discussion Forum</h2>
+
+  <div class="post-box">
+    <h6>Jane A. <span class="badge bg-success badge-role">Student</span></h6>
+    <p>How did you get your first internship?</p>
+    <button class="btn btn-sm btn-outline-primary">Like</button>
+    <button class="btn btn-sm btn-outline-dark">Comment</button>
+  </div>
+
+  <div class="post-box">
+    <h6>Michael K. <span class="badge bg-primary badge-role">Alumni</span></h6>
+    <p>Best skills for software engineering are problem solving, teamwork, and consistency.</p>
+    <button class="btn btn-sm btn-outline-primary">Like</button>
+    <button class="btn btn-sm btn-outline-dark">Comment</button>
+  </div>
+
+  <div class="post-box">
+    <h6>Sarah N. <span class="badge bg-primary badge-role">Alumni</span></h6>
+    <p>Looking for mentorship in business field? I can guide beginners.</p>
+    <button class="btn btn-sm btn-outline-primary">Like</button>
+    <button class="btn btn-sm btn-outline-dark">Comment</button>
+  </div>
+
+</section>
+
+<!-- MEMBERS SECTION -->
+<section class="container py-5">
+
+  <h2 class="section-title text-center">Active Members</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card-box text-center">
+        <h5>Sarah N.</h5>
+        <p class="text-muted">Software Engineer</p>
+        <span class="badge bg-primary">Alumni</span>
+        <br><br>
+        <button class="btn btn-dark btn-sm">Connect</button>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card-box text-center">
+        <h5>John M.</h5>
+        <p class="text-muted">Business Student</p>
+        <span class="badge bg-success">Student</span>
+        <br><br>
+        <button class="btn btn-dark btn-sm">Connect</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- GROUPS -->
+<section class="bg-light py-5">
+
+  <div class="container">
+
+    <h2 class="section-title text-center">Community Groups</h2>
+
+    <div class="row g-4 text-center">
+
+      <div class="col-md-3">
+        <div class="card-box">
+          💻 Tech Group
+          <br><br>
+          <button class="btn btn-outline-dark btn-sm">Join</button>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-box">
+          📊 Business Group
+          <br><br>
+          <button class="btn btn-outline-dark btn-sm">Join</button>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-box">
+          🎨 Design Group
+          <br><br>
+          <button class="btn btn-outline-dark btn-sm">Join</button>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-box">
+          🏅 Sports Group
+          <br><br>
+          <button class="btn btn-outline-dark btn-sm">Join</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ASK FOR HELP -->
+<section class="container py-5">
+
+  <h2 class="section-title text-center">Ask for Help</h2>
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-8">
+
+      <form class="card-box">
+
+        <input type="text" class="form-control mb-3" placeholder="Your Name">
+
+        <select class="form-select mb-3">
+          <option>Select Category</option>
+          <option>Internships</option>
+          <option>Career Advice</option>
+          <option>Mentorship</option>
+        </select>
+
+        <textarea class="form-control mb-3" rows="4" placeholder="Your Question"></textarea>
+
+        <button class="btn btn-dark w-100">Submit Question</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section class="container py-5">
+
+  <h2 class="section-title text-center">Announcements</h2>
+
+  <div class="alert alert-warning">
+    📢 Internship applications are now open!
+  </div>
+
+  <div class="alert alert-info">
+    📢 New mentorship program has been launched.
+  </div>
+
+</section>
+
+<!-- SUCCESS STORIES -->
+<section class="bg-light py-5 text-center">
+
+  <div class="container">
+
+    <h2 class="section-title">Success Stories</h2>
+
+    <p class="fst-italic">
+      “I got my first internship through this community.”
+    </p>
+
+    <p class="fst-italic">
+      “My mentor guided me into software development.”
+    </p>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="bg-dark text-white text-center py-5">
+
+  <div class="container">
+
+    <h2 class="fw-bold">Join the Community Today</h2>
+
+    <p>Connect, share ideas, and grow together with alumni and students.</p>
+
+    <button class="btn btn-light me-2">Join Community</button>
+    <button class="btn btn-primary me-2">Start Discussion</button>
+    <button class="btn btn-outline-light">Connect Members</button>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white text-center py-3">
+
+  <p class="mb-0">
+    © 2026 CodeQueen Connect | Community Hub
+  </p>
+
+</footer>
+
+</body>
+</html>
